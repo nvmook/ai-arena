@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "tools": [
+    { "id": "calculator.evaluate", "enabled": true },
+    {
+      "id": "dictionary.lookup",
+      "enabled": true,
+      "entries": {
+        "hello": "привет",
+        "world": "мир",
+        "benchmark": "бенчмарк"
+      }
+    }
+  ]
+}
