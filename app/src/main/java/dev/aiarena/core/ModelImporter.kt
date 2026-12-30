@@ -54,7 +54,7 @@ class ModelImporter(private val context: Context) {
                 "pte" -> ModelFormat.EXECUTORCH
                 else -> ModelFormat.UNKNOWN
             }
-            ImportedModel(id, displayName, destination, format, destination.length(), runtimeNote(format))
+            return ImportedModel(id, displayName, destination, format, destination.length(), runtimeNote(format))
         } catch (error: Throwable) {
             destination.delete()
             throw error

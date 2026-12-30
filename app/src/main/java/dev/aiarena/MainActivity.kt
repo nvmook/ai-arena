@@ -12,7 +12,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Calculate
-import androidx.compose.material.icons.rounded.Dictionary
+import androidx.compose.material.icons.rounded.Book
 import androidx.compose.material.icons.rounded.Memory
 import androidx.compose.material.icons.rounded.Psychology
 import androidx.compose.material3.*
@@ -241,7 +241,7 @@ private fun ArenaScreen() {
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                     AssistChip(onClick = {}, label = { Text("Calculator") }, leadingIcon = { Icon(Icons.Rounded.Calculate, null) })
-                    AssistChip(onClick = {}, label = { Text("Dictionary") }, leadingIcon = { Icon(Icons.Rounded.Dictionary, null) })
+                    AssistChip(onClick = {}, label = { Text("Dictionary") }, leadingIcon = { Icon(Icons.Rounded.Book, null) })
                 }
                 OutlinedButton(onClick = { toolsPicker.launch(arrayOf("application/json", "*/*")) }, enabled = !busy) {
                     Text("Импортировать tools.json")
